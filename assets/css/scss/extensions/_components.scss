@@ -1,0 +1,56 @@
+/* < --- EXTENSIONS / COMPONENTS --- > */
+
+// .button {
+//     background-color: $button-dark;
+//     &:hover,
+//     &:focus {
+//         background-color: $accent-color;
+//         color: $button-dark;
+//     }
+//     &_accent {
+//         background-color: $accent-color;
+//         color: $button-dark;
+//         &:hover,
+//         &:focus {
+//             background-color: $button-dark;
+//             color: $text-light;
+//         }
+//     }
+// }
+// .pagination {
+//     &__prev,
+//     &__next {
+//         svg {
+//             transition: fill $transition;
+//         }
+//         &:hover,
+//         &:focus {
+//             svg {
+//                 fill: $text-dark;
+//             }
+//         }
+//         &_disabled {
+//             background-color: transparent;
+//         }
+//     }
+// }
+.logo {
+    width: 175px;
+    aspect-ratio: 175 / 35;
+    @media (max-width: 800px) {
+        width: 140px;
+    }
+}
+.more,
+.back {
+    // font-weight: $bold;
+}
+.accent-text {
+    color: $text-accent;
+}
+.section {
+    &-title {
+        // font-weight: $bold;
+    }
+}
+/* < ---/ EXTENSIONS / COMPONENTS /--- > */

@@ -1,0 +1,29 @@
+extends ../layout.pug
+
+block content 
+    include ../includes/mixins
+    //- +hero
+    //- +hero("block")
+    //- +intro-quote
+    //- +intro-foto('square', 'about.png')
+    //- +intro
+        //- p.intro__description.
+        //-     На протяжении уже 10 лет я успешно работаю в этой сфере, сотрудничая с различными компаниями и брендами. 
+        //-     За это время накопил множество полезных знаний, которые теперь хочу передать другим. Именно поэтому
+        //-     я создал данный ресурс со своими мыслями, советами и идеями.
+    section.blog-list 
+        .container-outer 
+            h1.section-title.blog-list__title Вебмастера
+            .grid-layout.blog-list__grid-layout
+
+                - for (let i = webmastersData.data.length; i > 0; i--)
+                    .card.blog-item
+                        a.blog-item__link(href="/" + webmastersData.data[i-1][10])
+                            //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title.
+                                    !{webmastersData.data[i-1][0]}
+                                //- p.blog-item__description. 
+                                //-     #{blogData[i-1].subtitle}
+    //- +recent-posts('full')
+    //- +recent-news('full')

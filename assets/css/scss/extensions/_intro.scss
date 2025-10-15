@@ -1,0 +1,107 @@
+/* < --- EXTENSIONS / INTRO --- > */
+
+.intro-foto {
+    position: relative;
+    &__container {
+        padding-block: 50px;
+        // gap: 80px;
+        @media (max-width: 800px) {
+            padding-block: 0px;
+        }
+    }
+    &__wrapper-left {
+        align-items: end;
+        @media (max-width: 900px) {
+            align-items: center;
+        }
+    }
+    &__wrapper-right {
+        padding-right: 0;
+        padding-left: min(5.5vw, 80px);
+        @media (max-width: 900px) {
+            padding-left: 0;
+        }
+    }
+    &__title {
+        font-size: 50px;
+        color: #000;
+        font-weight: $regular;
+        line-height: $line-height-1;
+        @media (max-width: 1200px) {
+            font-size: 35px;
+        }
+        @media (max-width: 800px) {
+            font-size: 28px;
+        }
+        @media (max-width: 500px) {
+            font-size: 22px;
+        }
+    }
+    &__description {
+        font-weight: $medium;
+        line-height: $line-height-3;
+        max-width: 370px;
+        font-size: 24px;
+        @media (max-width: 1200px) {
+            font-size: 20px;
+        }
+        @media (max-width: 800px) {
+            font-size: $font-size-l;
+        }
+        @media (max-width: 700px) {
+            min-width: 100%;
+        }
+        @media (max-width: 500px) {
+            font-size: $font-size-m;
+        }
+    }
+    &__button {
+        border: 1px solid $button-dark;
+        // background-color: $accent-color;
+        // &:hover,
+        // &:focus {
+        //     background-color: $button-dark;
+        //     // color: $text-light;
+        // }
+    }
+    &__image {
+        &-square {
+            width: 525px;
+            @media (max-width: 1000px) {
+                width: 350px;
+            }
+            @media (max-width: 700px) {
+                width: 300px;
+            }
+            @media (max-width: 500px) {
+                width: 220px;
+            }
+        }
+    }
+    &::before {
+        position: absolute;
+        content: "";
+        background-image: linear-gradient(180deg, $accent-color 56.25%, transparent 100%);
+        width: 100%;
+        height: min(1100px, 100vw);
+        top: 0;
+        z-index: -1;
+        @media (max-width: 800px) {
+            height: 700px;
+        }
+        @media (max-width: 700px) {
+            height: 900px;
+        }
+        @media (max-width: 500px) {
+            height: 700px;
+        }
+    }
+}
+.intro + .intro {
+    @media (max-width: 800px) {
+        padding-top: 0;
+        padding-bottom: 50px;
+    }
+}
+
+/* < ---/ EXTENSIONS / INTRO /--- > */

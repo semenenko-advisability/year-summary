@@ -1,0 +1,293 @@
+/* < --- INTRO --- > */
+
+.intro {
+    padding: 80px 0 100px 0;
+    @media (max-width: 500px) {
+        padding: 40px 0 60px 0;
+    }
+    &__container {
+        text-align: center;
+    }
+    &__title {
+        font-size: 28px;
+        font-weight: $medium;
+        line-height: $line-height-2;
+        @media (max-width: 800px) {
+            font-size: 24px;
+        }
+        @media (max-width: 500px) {
+            font-size: $font-size-l;
+        }
+    }
+    &__description {
+        font-size: $font-size-l;
+        line-height: $line-height-4;
+        text-wrap: balance;
+        margin-top: $line-height-4;
+        @media (max-width: 800px) {
+            font-size: $font-size-m;
+        }
+        @media (max-width: 500px) {
+            font-size: $font-size-s;
+        }
+        &:first-child {
+            margin-top: 0;
+        }
+    }
+    &__button {
+        font-size: $font-size-m;
+        line-height: $line-height-3;
+        padding: 10px 55px;
+        margin-top: 60px;
+        @media (max-width: 800px) {
+            margin-top: 40px;
+        }
+        @media (max-width: 500px) {
+            font-size: $font-size-s;
+            padding: 10px 35px;
+            margin-top: 30px;
+        }
+        &:first-child {
+            margin-top: 0;
+        }
+    }
+}
+.intro-foto {
+    &__container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        @media (max-width: 1000px) {
+            gap: 24px;
+        }
+        @media (max-width: 700px) {
+            grid-template-columns: 100%;
+            gap: 50px;
+        }
+        @media (max-width: 500px) {
+            gap: 40px;
+        }
+    }
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        &-left {
+            align-items: center;
+            justify-content: center;
+            padding-inline: 24px;
+            @media (max-width: 1000px) {
+                padding-inline: 0;
+            }
+            @media (max-width: 700px) {
+                align-items: start;
+            }
+            @media (max-width: 500px) {
+                align-items: center;
+            }
+            &:has(> .intro-foto__image-rect) + .intro-foto__wrapper-right {
+                padding-inline: min(6vw, 86px);
+                @media (max-width: 1000px) {
+                    padding-inline: 0;
+                }
+                // padding-left: min(6vw, 86px);
+            }
+        }
+        &-right {
+            align-items: start;
+            padding-right: min(9vw, 135px);
+            @media (max-width: 1000px) {
+                padding-right: 0;
+            }
+        }
+    }
+    &__image {
+        width: 315px;
+        aspect-ratio: 1;
+        border-radius: 20px;
+        object-fit: cover;
+        @media (max-width: 1000px) {
+            width: 280px;
+        }
+        @media (max-width: 500px) {
+            width: 240px;
+        }
+        &-circle {
+            border-radius: 50%;
+        }
+        &-square {
+            width: 270px;
+            @media (max-width: 1000px) {
+                width: 250px;
+            }
+            @media (max-width: 500px) {
+                width: 220px;
+            }
+        }
+        &-rect {
+            width: 550px;
+            height: 330px;
+            @media (max-width: 1000px) {
+                width: 450px;
+                height: 280px;
+            }
+            @media (max-width: 700px) {
+                width: min(100%, 550px);
+                height: 220px;
+            }
+            // @media (max-width: 500px) {
+
+            // }
+        }
+    }
+    &__title {
+        line-height: $line-height-3;
+        font-size: $font-size-l;
+        font-weight: $semibold;
+        @media (max-width: 500px) {
+            font-size: $font-size-m;
+        }
+    }
+    &__description {
+        line-height: $line-height-3;
+        font-size: $font-size-l;
+        margin-top: $line-height-3;
+        @media (max-width: 800px) {
+            font-size: $font-size-m;
+        }
+        @media (max-width: 500px) {
+            font-size: $font-size-s;
+        }
+        &:first-child {
+            margin-top: 0;
+        }
+    }
+    &__button {
+        font-size: $font-size-m;
+        line-height: $line-height-3;
+        padding: 10px 55px;
+        margin-top: 50px;
+        @media (max-width: 700px) {
+            margin-top: 30px;
+        }
+        @media (max-width: 500px) {
+            font-size: $font-size-s;
+            padding: 10px 35px;
+        }
+        &:first-child {
+            margin-top: 0;
+        }
+    }
+    &-reverse {
+        .intro-foto__wrapper-right {
+            order: -1;
+            padding-left: min(9vw, 135px);
+            padding-right: 0;
+            @media (max-width: 1000px) {
+                padding-left: 0;
+            }
+            @media (max-width: 700px) {
+                order: 0;
+            }
+        }
+    }
+}
+.intro-quote {
+    &__container {
+        display: grid;
+        max-width: 1096px;
+        // position: relative;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        @media (max-width: 700px) {
+            grid-template-columns: 100%;
+            gap: 50px;
+        }
+        @media (max-width: 500px) {
+            gap: 40px;
+        }
+    }
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        padding-top: 160px;
+        @media (max-width: 800px) {
+            padding-top: 120px;
+        }
+        @media (max-width: 500px) {
+            padding-top: 80px;
+        }
+        &-left {
+            // font-size: 200px;
+            position: relative;
+            // padding-left: min(7.6vw, 110px);
+            padding-right: min(2.6vw, 110px);
+            gap: 45px;
+            @media (max-width: 1000px) {
+                padding-right: 0;
+            }
+            @media (max-width: 800px) {
+                gap: 30px;
+            }
+            &::before {
+                content: "“";
+                display: block;
+                position: absolute;
+                // width: 100px;
+                // left: min(7.6vw, 110px);
+                top: 0;
+                // height: 100px;
+                color: $text-accent;
+                font-size: 200px;
+                line-height: 1em;
+                font-weight: $black;
+                // background-color: red;
+                @media (max-width: 800px) {
+                    font-size: 150px;
+                }
+                @media (max-width: 500px) {
+                    font-size: 100px;
+                }
+            }
+        }
+        &-right {
+            // padding-right: min(7.6vw, 110px);
+            @media (max-width: 700px) {
+                padding-top: 0;
+            }
+        }
+    }
+    &__title {
+        font-size: 24px;
+        font-weight: $medium;
+        line-height: $line-height-3;
+        text-wrap: balance;
+        @media (max-width: 800px) {
+            font-size: $font-size-xl;
+        }
+        @media (max-width: 500px) {
+            font-size: $font-size-l;
+        }
+    }
+    &__description {
+        font-size: $font-size-l;
+        line-height: $line-height-4;
+        @media (max-width: 800px) {
+            font-size: $font-size-m;
+        }
+        @media (max-width: 500px) {
+            font-size: $font-size-s;
+        }
+    }
+    &__button {
+        font-size: $font-size-m;
+        line-height: $line-height-3;
+        padding: 10px 55px;
+        @media (max-width: 500px) {
+            font-size: $font-size-s;
+            padding: 10px 35px;
+        }
+    }
+}
+
+/* < ---/ INTRO /--- > */

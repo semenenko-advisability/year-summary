@@ -1,0 +1,29 @@
+extends ../layout.pug
+
+block content
+    section.blog-list 
+        .container-outer 
+            h1.section-title.blog-list__title #{title}
+            .grid-layout.blog-list__grid-layout.news-swiper
+
+                - let newsPagesCount = Math.ceil(newsData.news.length / newsLimit)
+                
+                - for (let i = newsData.news.length; i > 0 && i > newsData.news.length - newsLimit; i--)
+                    .card.blog-item
+                        a.blog-item__link(href="/news/"+ newsData.news[i-1].slug)
+                            img.blog-item__image(src="/data/news/img/" + newsData.news[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title.
+                                    #{newsData.news[i-1].title}
+                                time.time.blog-item__time #{newsData.news[i-1].date.split(" ")[0]}
+
+            - if (newsPagesCount > 1)
+                .pagination
+                    a.button.pagination__prev.pagination__prev_disabled(href="/news/")
+                        span Предыдущая страница
+                        svg
+                            use(xlink:href="/assets/images/icons/sprite.svg#pagination-prev")
+                    a.button.pagination__next(href="/news/page/2")
+                        span Следующая страница
+                        svg
+                            use(xlink:href="/assets/images/icons/sprite.svg#pagination-next")

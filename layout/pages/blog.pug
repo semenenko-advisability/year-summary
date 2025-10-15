@@ -1,0 +1,16 @@
+extends ../layout.pug
+
+block content
+    section.blog-list 
+        .container-outer 
+            h1.section-title.blog-list__title #{title}
+            .grid-layout.blog-list__grid-layout
+
+                - for (let i = blogData.length; i > 0; i--)
+                    .card.blog-item
+                        a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                            img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title #{blogData[i-1].title}
+                                p.blog-item__description. 
+                                    #{blogData[i-1].subtitle}

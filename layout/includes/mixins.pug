@@ -1,0 +1,330 @@
+//- - const newsData = require('/data/news/news.json')
+//- - const webmastersData = require('/data/webmasters.json')
+-
+    let heroTitle = conf.heroTitle
+    let heroDescription = conf.heroDescription
+    let heroButton = conf.hasHeroButton
+
+    let introTitle = conf.introTitle
+    let introDescription = conf.introDescription
+
+    let aboutTitle = conf.aboutTitle
+    let aboutDescription = conf.aboutDescription
+
+//- order = 'banner' || 'block'
+mixin hero(type = "banner")
+    - let className = "hero__" + type
+    section.hero 
+        .container-outer 
+            .hero__container(class=className)
+                - if (heroTitle)
+                    h1.hero__title !{heroTitle}
+                - if (heroDescription && type != "banner")
+                    p.hero__description !{heroDescription}
+                - if (heroButton && type != "banner")
+                    a.button.button_accent.hero__button(href="/about") Подробнее
+
+mixin intro-quote
+    - let className = "intro-quote__container-" + order
+    section.intro.intro-quote&attributes(attributes)
+        .container-outer.intro-quote__container(class = className)
+            .intro-quote__wrapper.intro-quote__wrapper-left
+                - if (introTitle)
+                    span.intro-quote__title !{introTitle}
+                a.button.intro-quote__button(href="/about") Подробнее
+            .intro-quote__wrapper.intro-quote__wrapper-right
+                - if (introDescription)
+                    p.intro-quote__description !{introDescription}
+
+mixin intro-foto(fotoType, file)
+    section.intro.intro-foto&attributes(attributes)
+        .container-outer.intro-foto__container 
+            .intro-foto__wrapper.intro-foto__wrapper-left
+                +foto(fotoType, file).intro-foto__image
+            .intro-foto__wrapper.intro-foto__wrapper-right
+                - if (introTitle)
+                    span.intro-foto__title !{introTitle}
+                - if (introDescription)
+                    p.intro-foto__description !{introDescription}
+                a.button.intro-foto__button(href="/about") Подробнее
+
+mixin intro
+    section.intro 
+        .container-outer
+            .container-inner.intro__container 
+                if block
+                    block
+                else
+                    //- - if (introTitle)
+                    //-     span.intro__title !{introTitle}
+                    - if (introDescription)
+                        //- p.intro__description !{introDescription}
+                        p.intro__description
+                            pre(style="text-align: left;").
+                                !{JSON.stringify(webmastersData.columns, null, 2)}
+                            //- pre(style="text-align: left;").
+                            //-  !{JSON.stringify(webmastersData.data[0][6], null, 2)}
+                            pre(style="text-align: left;")
+                                - 
+                                    let arr = Object.values(webmastersData.data[0][6]);
+
+                                //- !{JSON.stringify(Object.values(webmastersData.data[0][6]), null, 2)}
+                    //- a.button.intro__button(href="/about") Подробнее
+
+//- order = 'direct' || 'reverse'
+//- banner = false || 'banner'
+//- hasSidebar = 'true' || 'false'
+mixin about(order = "direct", banner = false, hasSidebar = true)
+    - let className = "about__layout-" + order
+    - if (!hasSidebar) className +=  " about__layout-nosidebar"
+    section.about 
+        .container-outer 
+            h1.section-title.about__title #{title}
+            if banner == 'banner'
+                +foto('wide', 'about-wide.png').about__image
+            .about__layout(class=className)
+                if block
+                    block
+                else
+                    .about__content 
+                        +foto.about__image
+                        +subtitle 
+                        +text
+                    aside.about__sidebar(class={"about__sidebar-centered": order !== 'reverse'})
+                        +subtitle('big', 'Для связи<br> со мной')
+                        +form
+
+//- type = 'circle' || 'square' || 'rect' || 'wide' || 'vertical'
+//- file = 'about.png' || '<your-image>'
+mixin foto(type = "circle", file = "about.png")
+    -
+        let className;
+        if ( attributes.class ) {
+            className = attributes.class + "-" + type; 
+        } else {
+            className = ''
+        }
+
+    img(src="./assets/images/img/" + file alt="Фото-портрет" class=className)&attributes(attributes)
+
+//- size = 'small' || 'big'
+//- title = '<your-title>'
+mixin subtitle(size = 'small', title = aboutTitle)
+    - let className = "about__subtitle-" + size
+    h2.about__subtitle(class=className) !{title}
+
+mixin text 
+    .about__text-wrapper 
+        if block
+            block
+        else 
+            |!{aboutDescription}
+            
+mixin form
+    .form
+        form.contact-form.form__contact-form(method="POST" action="/about")
+            input.contact-form__name(name="name", type="text", placeholder="Ваше имя*", required)
+            input.contact-form__email(name="email", type="email", placeholder="E-mail*", required)
+            p.contact-form__textarea-wrapper
+                textarea.contact-form__textarea(name="message", placeholder="Ваше сообщение*", required)
+            label.contact-form__checkbox.check.text
+                input.check__input.visually-hidden(type="checkbox", required, checked)
+                span.check__box.
+                By signing and clicking Submit, you affirm you have read and agree
+                to the Privacy Policy and Terms of Use and want to receive news
+            button.contact-form__button.button.button_accent(type="submit") Отправить
+
+mixin recent-posts(full)
+    -
+        for (let i=1; i<=12; i++) {
+            post[6][i] = post[6][i] || 0
+            //- console.log(post[6][i])
+        }
+
+        let quartersProfit = {
+        "1": post[6][1] + post[6][2] + post[6][3], 
+        "2": post[6][4] + post[6][5] + post[6][6], 
+        "3": post[6][7] + post[6][8] + post[6][9],
+        "4": post[6][10] + post[6][11] + post[6][12]
+        }
+
+        let quartersPercent = structuredClone(quartersProfit);
+        //- let quarters = {
+        //- post[6][1] + post[6][2] + post[6][3], 
+        //- post[6][4] + post[6][5] + post[6][6], 
+        //- post[6][7] + post[6][8] + post[6][9],
+        //- post[6][10] + post[6][11] + post[6][12] 
+        //- }
+
+        let arr = Object.values(quartersPercent);
+        let max = Math.max(...arr);
+
+        //- console.log(quartersProfit)
+
+        for (let i=1; i<=Object.keys(quartersPercent).length; i++) {
+            quartersPercent[i] = Number((quartersPercent[i] / max * 100).toFixed(1))
+        }
+
+        //- console.log(max)
+        console.log(quartersProfit)
+        console.log(quartersPercent)
+
+        //- - console.log(post[6]."11");
+    //- - console.log(typeof quarters[1]);
+    //- - console.log(arr.indexOf(max));
+    - if (blogData.length)
+        section.blog
+            .container-outer.blog__container
+                - if (full=full)
+                    .blog__wrapper
+                        - if (post)
+                            h2.blog__title.section-title !{post[0]}
+                        - else 
+                            h2.blog__title.section-title Карточки
+
+                        //- a.more.blog__more(href="/blog") 
+                        //-     span Читать все
+                        //-     svg
+                        //-         use(xlink:href="/assets/images/icons/sprite.svg#more-arrow")
+
+                .blog__swiper.swiper.blog-swiper
+                    .swiper-wrapper.blog__swiper-wrapper
+
+                        //- - for (let i = blogData.length; i > blogData.length - 3 && i > 0; i--)
+                        //-     .card.blog-item.swiper-slide
+                        //-         a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                        //-             img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                        //-             .blog-item__wrapper
+                        //-                 h3.blog-item__title #{blogData[i-1].title}
+                        //-                 p.blog-item__description. 
+                        //-                     #{blogData[i-1].subtitle}
+
+                        //- - for (let i = blogData.length; i > 0; i--)
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 1
+                                h3.blog-item__title Ваша динамика в 2024 году
+                                p.blog-item__description
+                                    pre #{JSON.stringify(post[6], null, 2)}
+                                    pre #{JSON.stringify(quartersProfit, null, 2)}
+                                    pre #{JSON.stringify(quartersPercent, null, 2)}
+                                    //- pre #{JSON.stringify(post[6][10], null, 2)}
+                                    //- #{JSON.stringify(post[6], null, 2)}
+
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 2
+                                h3.blog-item__title В 2024 вы выросли с нами в сравнении с 2023 годом
+                                p.blog-item__description
+                                    pre.
+                                        #{JSON.stringify(post[6], null, 2)}
+
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 3
+                                h3.blog-item__title Сколько новых офферов запустили за год
+                                p.blog-item__description
+                                    pre.
+                                        #{JSON.stringify(post[1], null, 2)}
+
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 4
+                                h3.blog-item__title Топ 5 гео по офферам
+                                p.blog-item__description
+                                    pre.
+                                        #{JSON.stringify(post[7], null, 2)}
+
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 5
+                                h3.blog-item__title Самое профитное гео
+                                p.blog-item__description
+                                    pre.
+                                        #{JSON.stringify(post[8], null, 2)}
+
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 6
+                                h3.blog-item__title Лучший оффер-2024
+                                p.blog-item__description
+                                    pre.
+                                        #{JSON.stringify(post[8], null, 2)}
+
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 7
+                                h3.blog-item__title Самый профитный месяц в 2024 году
+                                p.blog-item__description
+                                    pre.
+                                        #{JSON.stringify(post[6], null, 2)}
+
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 8
+                                h3.blog-item__title На что хватило бы профита топового месяца 
+                                p.blog-item__description
+                                    pre.
+                                        #{JSON.stringify(post[6], null, 2)}
+
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 9
+                                h3.blog-item__title Рофловая карточка
+                                //- p.blog-item__description
+                                //-     pre.
+                                //-         #{JSON.stringify(post[6], null, 2)}
+
+                        .card.blog-item.swiper-slide
+                            //- a.blog-item__link(href="/blog/" + blogData[i-1].slug)
+                                //- img.blog-item__image(src="/data/blog/img/" + blogData[i-1].image, alt="blog image")
+                            .blog-item__wrapper
+                                h3.blog-item__title(style="text-align: center; font-size: 30px;") 10
+                                h3.blog-item__title Итог
+                                p.blog-item__description
+                                    //- pre.
+                                    //-     #{JSON.stringify(post[6], null, 2)}
+
+                    .swiper-pagination
+
+mixin recent-news(full)
+    - if (newsData.news.length)
+        section.blog
+            .container-outer.blog__container
+                - if (full=full)
+                    .blog__wrapper
+                        h2.blog__title.section-title Новости
+                        a.more.blog__more(href="/news")
+                            span Все новости
+                            svg
+                                use(xlink:href="/assets/images/icons/sprite.svg#more-arrow")
+                .blog__swiper.swiper.news-swiper
+                    .swiper-wrapper
+
+                        - for (let i = newsData.news.length; i > newsData.news.length - 3 && i > 0; i--)
+                            .card.blog-item.swiper-slide
+                                a.blog-item__link(href="/news/" + newsData.news[i-1].slug)
+                                    img.blog-item__image(src="/data/news/img/" + newsData.news[i-1].image, alt="blog image")
+                                    .blog-item__wrapper
+                                        h3.blog-item__title #{newsData.news[i-1].title}
+                                        time.time.blog-item__time #{newsData.news[i-1].date.split(" ")[0]}
+
+                    .swiper-pagination

@@ -1,0 +1,20 @@
+//- - const conf = require('../../config'); // require is not a function
+- const date = new Date();
+- const email = conf.adminEmail
+- const footerText = conf.footerText
+
+footer.footer
+    .container-outer
+        .footer__container
+            div
+                .logo.footer__logo
+                    a.logo__link(href="/")
+                        img.logo__image(src="/assets/images/icons/logo-light.svg", alt="")
+                p.footer__info !{footerText}
+                a.footer__mail(href=`mailto:${email}`) !{email}
+            div
+                p.copyright.footer__copyright © #{date.getFullYear()} Все права защищены
+                span.eighteen.footer__eighteen 18+
+script(src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js")
+script(src="/assets/js/sliders.js")
+script(src="/assets/js/script.js")

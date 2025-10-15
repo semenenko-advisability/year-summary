@@ -1,0 +1,43 @@
+/* < --- EXTENSIONS / HEADER --- > */
+
+.header {
+    // &__container {
+    //     justify-content: start;
+    //     gap: 55px;
+    //     @media (max-width: 700px) {
+    //         justify-content: space-between;
+    //     }
+    // }
+    // &__menu {
+    //     position: absolute;
+    //     transform: translateX(50%);
+    //     right: 50%;
+    // }
+    // &__logo {
+    //     position: relative;
+    //     &::after {
+    //         position: absolute;
+    //         left: calc(100% + 15px);
+    //         top: 50%;
+    //         content: "Digital Communication Blog";
+    //         white-space: nowrap;
+    //         font-weight: $bold;
+    //         color: #000;
+    //         transform: translateY(-50%);
+    //         @media (max-width: 800px) {
+    //             left: calc(100% + 10px);
+    //             font-size: $font-size-s;
+    //         }
+    //         @media (max-width: 500px) {
+    //             display: none;
+    //         }
+    //     }
+    // }
+}
+.menu {
+    &__link {
+        // font-weight: $bold;
+    }
+}
+
+/* < ---/ EXTENSIONS / HEADER /--- > */

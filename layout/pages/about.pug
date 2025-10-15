@@ -1,0 +1,15 @@
+extends ../layout.pug
+
+block content
+    include ../includes/mixins
+    +about('reverse')
+        .about__content 
+            +foto('square', 'about.png').about__image
+            +subtitle
+            +text
+        aside.about__sidebar
+            +subtitle('big', 'Для связи<br> со мной')
+            +form
+    //- +about('', 'about.png')
+    //- +about('sidebar-right')
+    //- +about

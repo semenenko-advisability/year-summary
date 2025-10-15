@@ -1,0 +1,38 @@
+/* < --- EXTENSIONS / HERO --- > */
+
+.hero {
+    &__block {
+        padding: 45px 0;
+        .hero__title {
+            font-size: 70px;
+            @media (max-width: 800px) {
+                font-size: 50px;
+            }
+            @media (max-width: 600px) {
+                font-size: 30px;
+            }
+        }
+        .hero__description {
+            // font-size: 26px;
+            // line-height: $line-height-1;
+            font-weight: $bold;
+            // margin-inline: 0;
+            // @media (max-width: 800px) {
+            //     font-size: 20px;
+            // }
+            // @media (max-width: 600px) {
+            //     font-size: $font-size-l;
+            //     line-height: $line-height-3;
+            // }
+            // @media (max-width: 500px) {
+            //     font-size: $font-size-m;
+            // }
+        }
+    }
+    // &__title {
+    //     position: relative;
+    //     z-index: 1;
+    //     color: #000;
+    // }
+}
+/* < ---/ EXTENSIONS / HERO /--- > */

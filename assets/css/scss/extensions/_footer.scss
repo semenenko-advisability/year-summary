@@ -1,0 +1,20 @@
+/* < --- EXTENSIONS / FOOTER --- > */
+
+.footer {
+    &__container {
+        // background-color: $accent-color;
+        // background-image: url(/assets/images/img/footer.png);
+        // background-repeat: no-repeat;
+        // background-position: center;
+        // background-size: cover;
+    }
+    &__logo {
+        width: 145px;
+        aspect-ratio: 145 / 29;
+        @media (max-width: 800px) {
+            width: 110px;
+        }
+    }
+}
+
+/* < ---/ EXTENSIONS / FOOTER /--- > */

@@ -1,0 +1,29 @@
+extends ../layout.pug
+
+block content
+    include ../includes/mixins
+    //- Редирект для постов
+    //- if (post.url && post.token)
+    //-     if (!referrer || referrer && !referrer.includes(conf.siteName) && !referrer.includes("localhost"))
+    //-         script.
+    //-             let redirectUrl = "#{post.url}" + "?erid=" + "#{post.token}";
+    //-             window.location.replace(redirectUrl);
+
+    //- section.publication 
+    //-     .container-outer 
+    //-         h1.section-title.blog-list__title #{post.title}
+    //-         a.back.publication__back(href="/blog")
+    //-             svg
+    //-                 use(xlink:href="/assets/images/icons/sprite.svg#back-arrow")
+    //-             span Вернуться
+    //-         img.publication__banner(src="/data/blog/img/" + post.image, alt="blog main image")
+    //-         .publication__content
+    //-             .container-inner
+    //-                 p.token Реклама. erid: #{post.token}
+    //-                 | !{post.content}
+    //-                 p
+    //-                     a(href=post.url, target="_blank") !{post.url}
+    //- include ../includes/mixins
+    //- +intro
+    +recent-posts('full')
+

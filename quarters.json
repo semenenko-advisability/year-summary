@@ -1,0 +1,767 @@
+{
+    "webmasters": [
+        {
+            "id": 1,
+            "name": "166890",
+            "maxQuarter": 3,
+            "newOffers": 69,
+            "growPercent": 15147,
+            "geo": [
+                "FR",
+                "AU",
+                "BE",
+                "CH",
+                "GB"
+            ],
+            "topOffer": "8878 Goldenbet [hybrid] [WW] 166890",
+            "topMonth": 8,
+            "bigmacVariation": 2,
+            "otherVariation": 2,
+            "managerId": 1
+        },
+        {
+            "id": 2,
+            "name": "167036",
+            "maxQuarter": 3,
+            "newOffers": 62,
+            "growPercent": null,
+            "geo": [
+                "GR",
+                "GB",
+                "DE",
+                "AU",
+                "NL"
+            ],
+            "topOffer": "11063 Malina Casino [CPA] [SEO, PPC] [GR, CZ, PL]",
+            "topMonth": 6,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 3,
+            "name": "167122",
+            "maxQuarter": 3,
+            "newOffers": 36,
+            "growPercent": null,
+            "geo": [
+                "GB",
+                "IE",
+                "AU"
+            ],
+            "topOffer": "10414 Slotmonster [CPA] [SEO] [UK] 167122",
+            "topMonth": 8,
+            "bigmacVariation": 3,
+            "otherVariation": 4,
+            "managerId": 1
+        },
+        {
+            "id": 4,
+            "name": "169389",
+            "maxQuarter": 3,
+            "newOffers": 6,
+            "growPercent": null,
+            "geo": [
+                "MZ",
+                "CG",
+                "DE",
+                "CD",
+                "PH"
+            ],
+            "topOffer": "8539 PremierBet [CPA] [MZ MW ML AO TG ZW GA]",
+            "topMonth": 8,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 5,
+            "name": "169713",
+            "maxQuarter": 4,
+            "newOffers": 12,
+            "growPercent": null,
+            "geo": [
+                "TR",
+                "PL",
+                "GB",
+                "DE",
+                "NL"
+            ],
+            "topOffer": "11511 Olabahis - [CPA] - [TR] - [рассылки]",
+            "topMonth": 10,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 6,
+            "name": "Adgaming",
+            "maxQuarter": 3,
+            "newOffers": 20,
+            "growPercent": 69,
+            "geo": [
+                "IN",
+                "IT",
+                "GB"
+            ],
+            "topOffer": "9755 Liga Stavok - [CPA] - [RU] TG/контекст",
+            "topMonth": 8,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 7,
+            "name": "AstralAff",
+            "maxQuarter": 1,
+            "newOffers": 15,
+            "growPercent": null,
+            "geo": [
+                "ES",
+                "IT",
+                "PL",
+                "CZ",
+                "DE"
+            ],
+            "topOffer": "10124 QuickWin - [CPA] - [ES] - [FB]",
+            "topMonth": 3,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 8,
+            "name": "Chef Team",
+            "maxQuarter": 3,
+            "newOffers": 300,
+            "growPercent": 300,
+            "geo": [
+                "SE",
+                "TR",
+                "AZ"
+            ],
+            "topOffer": "6964 PinUp - [RU UA KZ AZ UZ IN BR TR PE BD MX CA] - [CPA]",
+            "topMonth": 8,
+            "bigmacVariation": 3,
+            "otherVariation": 5,
+            "managerId": 1
+        },
+        {
+            "id": 9,
+            "name": "Curka Limited",
+            "maxQuarter": 3,
+            "newOffers": 10,
+            "growPercent": null,
+            "geo": [
+                "AE",
+                "AT",
+                "DE",
+                "GB",
+                "DK"
+            ],
+            "topOffer": "11119 Rooli - [CPA] [AE] [FB] private",
+            "topMonth": 8,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 10,
+            "name": "desercom",
+            "maxQuarter": 3,
+            "newOffers": 12,
+            "growPercent": 875,
+            "geo": [
+                "BR",
+                "CA",
+                "AU",
+                "DE",
+                "GR"
+            ],
+            "topOffer": "10155 Betsat [CPA] [BR] bl 5 euro",
+            "topMonth": 3,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 11,
+            "name": "Dollar",
+            "maxQuarter": 3,
+            "newOffers": 16,
+            "growPercent": 2128,
+            "geo": [
+                "CZ",
+                "FR",
+                "ES",
+                "IE"
+            ],
+            "topOffer": "10301 Joker8 - [CPA] - [CZ] - [FB apps]",
+            "topMonth": 8,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 12,
+            "name": "Emorvalentin",
+            "maxQuarter": 1,
+            "newOffers": 13,
+            "growPercent": null,
+            "geo": [
+                "BR",
+                "PE",
+                "MX",
+                "CO",
+                "CL"
+            ],
+            "topOffer": "8813 Betboom Casino ASO [BR] [Private]",
+            "topMonth": 1,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 13,
+            "name": "Fellow's",
+            "maxQuarter": 1,
+            "newOffers": 4,
+            "growPercent": 1635,
+            "geo": [
+                "EG",
+                "VN",
+                "ID",
+                "SN",
+                "PH"
+            ],
+            "topOffer": "11974 Melbet [CPA]",
+            "topMonth": 10,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 14,
+            "name": "GipsyLand",
+            "maxQuarter": 1,
+            "newOffers": 15,
+            "growPercent": null,
+            "geo": [
+                "ID",
+                "BR",
+                "AU",
+                "SE"
+            ],
+            "topOffer": "12127 1xbet [155676] [ID]",
+            "topMonth": 2,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 15,
+            "name": "icqadvert",
+            "maxQuarter": 3,
+            "newOffers": 3,
+            "growPercent": 61,
+            "geo": [
+                "BR",
+                "MZ",
+                "PT",
+                "MW",
+                "IT"
+            ],
+            "topOffer": "10269 Granawin - [CPA] - [BR] общие ключи [private]",
+            "topMonth": 8,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 16,
+            "name": "INCITE",
+            "maxQuarter": 4,
+            "newOffers": 0,
+            "growPercent": null,
+            "geo": [
+                "BR",
+                "EG",
+                "TR",
+                "MY"
+            ],
+            "topOffer": "8519 Mostbet [Сasino] - [CPA] [IN AZ UZ PL CZ PT HU EG KG MA GR BY TR]",
+            "topMonth": 11,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 17,
+            "name": "Lopan",
+            "maxQuarter": 3,
+            "newOffers": 19,
+            "growPercent": 457,
+            "geo": [
+                "EG",
+                "KG",
+                "PK",
+                "MZ",
+                "AE"
+            ],
+            "topOffer": "8476 Melbet [CPA] [private]",
+            "topMonth": 8,
+            "bigmacVariation": 3,
+            "otherVariation": 3,
+            "managerId": 1
+        },
+        {
+            "id": 18,
+            "name": "Marlon",
+            "maxQuarter": 3,
+            "newOffers": 28,
+            "growPercent": 8384,
+            "geo": [
+                "CA",
+                "ES",
+                "FR",
+                "PL",
+                "BR"
+            ],
+            "topOffer": "11503 Granawin - [CPA] - [CA] [FB]",
+            "topMonth": 8,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 19,
+            "name": "mobdevprom",
+            "maxQuarter": 1,
+            "newOffers": 115,
+            "growPercent": 488,
+            "geo": [
+                "IN",
+                "KR",
+                "MA",
+                "FR",
+                "EG"
+            ],
+            "topOffer": "9716 1xBet [CPA]",
+            "topMonth": 3,
+            "bigmacVariation": 3,
+            "otherVariation": 4,
+            "managerId": 1
+        },
+        {
+            "id": 20,
+            "name": "posekunchiki",
+            "maxQuarter": 3,
+            "newOffers": 105,
+            "growPercent": 134,
+            "geo": [
+                "AU",
+                "BR",
+                "MX",
+                "CO",
+                "TR"
+            ],
+            "topOffer": "11197 Lucky Hunter - [CPA] - [AU] - [81218 private] NEW",
+            "topMonth": 7,
+            "bigmacVariation": 3,
+            "otherVariation": 3,
+            "managerId": 1
+        },
+        {
+            "id": 21,
+            "name": "Prague Marketing",
+            "maxQuarter": 1,
+            "newOffers": 55,
+            "growPercent": 89,
+            "geo": [
+                "CZ",
+                "NL",
+                "CA",
+                "DK",
+                "SE"
+            ],
+            "topOffer": "8490 Bruno Casino - [CPA] - [NL, FR] [FB, UAC, InApp Android]",
+            "topMonth": 2,
+            "bigmacVariation": 2,
+            "otherVariation": 2,
+            "managerId": 1
+        },
+        {
+            "id": 22,
+            "name": "rahvalskiy",
+            "maxQuarter": 3,
+            "newOffers": 17,
+            "growPercent": 1613,
+            "geo": [
+                "FI",
+                "BY",
+                "UZ"
+            ],
+            "topOffer": "9905 Kent - [CPA] - [RU] SEO",
+            "topMonth": 3,
+            "bigmacVariation": 2,
+            "otherVariation": 2,
+            "managerId": 1
+        },
+        {
+            "id": 23,
+            "name": "senatuspopulus",
+            "maxQuarter": 2,
+            "newOffers": 41,
+            "growPercent": 163,
+            "geo": [
+                "BR",
+                "IT",
+                "ZA",
+                "NZ",
+                "CZ"
+            ],
+            "topOffer": "7550 Yebostar Casino - [CPA] - [ZA]",
+            "topMonth": 7,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 24,
+            "name": "sportbets",
+            "maxQuarter": 2,
+            "newOffers": 8,
+            "growPercent": 639,
+            "geo": [
+                "UA"
+            ],
+            "topOffer": "11179 Fonbet - [RU] - [CPA]- [ЦУПИС] - [149584 private]",
+            "topMonth": 7,
+            "bigmacVariation": 2,
+            "otherVariation": 2,
+            "managerId": 1
+        },
+        {
+            "id": 25,
+            "name": "Syndicate",
+            "maxQuarter": 3,
+            "newOffers": 88,
+            "growPercent": 85,
+            "geo": [
+                "DE",
+                "SE",
+                "BR",
+                "DK",
+                "IT"
+            ],
+            "topOffer": "8898 Verde Casino [FB UAС]",
+            "topMonth": 7,
+            "bigmacVariation": 3,
+            "otherVariation": 4,
+            "managerId": 1
+        },
+        {
+            "id": 26,
+            "name": "Temnyy",
+            "maxQuarter": 1,
+            "newOffers": 6,
+            "growPercent": 21,
+            "geo": [
+                "AE",
+                "EG",
+                "SA",
+                "FR"
+            ],
+            "topOffer": "277 Casino-X - CPA [RU] - SEO, ASO, PPC",
+            "topMonth": 2,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 27,
+            "name": "toronto",
+            "maxQuarter": 3,
+            "newOffers": 8,
+            "growPercent": null,
+            "geo": [
+                "ZA",
+                "PH",
+                "AU",
+                "NZ",
+                "BR"
+            ],
+            "topOffer": "11231 Yebostar Casino - [CPA] - [ZA] 169456",
+            "topMonth": 10,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 28,
+            "name": "Traffic Devils Kiev",
+            "maxQuarter": 3,
+            "newOffers": 152,
+            "growPercent": 30,
+            "geo": [
+                "IT",
+                "FR",
+                "ES",
+                "BR",
+                "NL"
+            ],
+            "topOffer": "10402 Verde Casino [ASO]",
+            "topMonth": 6,
+            "bigmacVariation": 3,
+            "otherVariation": 3,
+            "managerId": 1
+        },
+        {
+            "id": 29,
+            "name": "Traffic Devils Sem",
+            "maxQuarter": 2,
+            "newOffers": 12,
+            "growPercent": null,
+            "geo": [
+                "BR",
+                "IE",
+                "EG",
+                "LT",
+                "GR"
+            ],
+            "topOffer": "11517 Lamabet [CPA] [IE GR IT] [ASO]",
+            "topMonth": 5,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 30,
+            "name": "TrafficSquad",
+            "maxQuarter": 1,
+            "newOffers": 15,
+            "growPercent": 65,
+            "geo": [
+                "BR",
+                "IN",
+                "ES",
+                "FR"
+            ],
+            "topOffer": "10015 Betboom Casino [Mindep] [BR] [PPC]",
+            "topMonth": 2,
+            "bigmacVariation": 2,
+            "otherVariation": 2,
+            "managerId": 1
+        },
+        {
+            "id": 31,
+            "name": "Traffter",
+            "maxQuarter": 3,
+            "newOffers": 15,
+            "growPercent": 323,
+            "geo": [
+                "FR",
+                "DE",
+                "BD",
+                "BE",
+                "CM"
+            ],
+            "topOffer": "11086 Cashed - [CPA] - [ES, FR, DE, AT, CH, BE, CA] - [FB apps]",
+            "topMonth": 8,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 32,
+            "name": "traffter2",
+            "maxQuarter": 3,
+            "newOffers": 11,
+            "growPercent": null,
+            "geo": [
+                "CA",
+                "DE",
+                "CZ",
+                "IT",
+                "ES"
+            ],
+            "topOffer": "11862 Lazybar - [CPA] - [ES, DE, AT, CH, BE] - [FB apps/ASO]",
+            "topMonth": 10,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 33,
+            "name": "vd-40",
+            "maxQuarter": 3,
+            "newOffers": 12,
+            "growPercent": 6756,
+            "geo": [
+                "CA",
+                "DE",
+                "FR",
+                "BR",
+                "AT"
+            ],
+            "topOffer": "8811 LuckyDreams [CPA] - [AU CH AT AE DE CA NZ NO DK FI IE] [FB UAC]",
+            "topMonth": 7,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 34,
+            "name": "wakeapp",
+            "maxQuarter": 3,
+            "newOffers": 14,
+            "growPercent": null,
+            "geo": [
+                "IT",
+                "DE",
+                "CG",
+                "CD",
+                "MZ"
+            ],
+            "topOffer": "9292 AmunRa - [CPA] [CH, DE, AT, GR, AE, KW, OM, SA, QA, BH, MX, CL, FI, LT, NO, ES, HU, CA] [FB, UAC, ASO]",
+            "topMonth": 7,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 35,
+            "name": "WWL",
+            "maxQuarter": 1,
+            "newOffers": 14,
+            "growPercent": 504,
+            "geo": [
+                "AU",
+                "AT",
+                "MZ",
+                "CM"
+            ],
+            "topOffer": "11000 Lukki [CPA] [AT, SE, NO, DK, CH, IE, CA, DE] [SEO, ASO, PPC, FB, UAC]",
+            "topMonth": 3,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 36,
+            "name": "YellowApp",
+            "maxQuarter": 4,
+            "newOffers": 3,
+            "growPercent": null,
+            "geo": [
+                "CA",
+                "PL",
+                "BE",
+                "SN",
+                "AT"
+            ],
+            "topOffer": "11577 Luckyliner - [CPA] - [CA] - [FB/ASO/PPC/SEO]",
+            "topMonth": 10,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 37,
+            "name": "ZMteam new",
+            "maxQuarter": 2,
+            "newOffers": 27,
+            "growPercent": null,
+            "geo": [
+                "FR",
+                "CA",
+                "ES",
+                "IE",
+                "NZ"
+            ],
+            "topOffer": "9266 QuickWin - [CPA] - [FR] - [FB]",
+            "topMonth": 4,
+            "bigmacVariation": 2,
+            "otherVariation": 2,
+            "managerId": 1
+        },
+        {
+            "id": 38,
+            "name": "Zorka",
+            "maxQuarter": 3,
+            "newOffers": 14,
+            "growPercent": 48,
+            "geo": [
+                "DE",
+                "NL",
+                "CA",
+                "PT",
+                "NZ"
+            ],
+            "topOffer": "11332 Spinsy - [CPA] - [DE CH CZ] - [FB apps]",
+            "topMonth": 7,
+            "bigmacVariation": 1,
+            "otherVariation": 1,
+            "managerId": 1
+        },
+        {
+            "id": 39,
+            "name": "Шевчук",
+            "maxQuarter": 1,
+            "newOffers": 1,
+            "growPercent": 506,
+            "geo": [
+                "DE",
+                "RO",
+                "SE"
+            ],
+            "topOffer": "8899 Verde Casino [ASO]",
+            "topMonth": 1,
+            "bigmacVariation": 3,
+            "otherVariation": 3,
+            "managerId": 1
+        }
+    ],
+    "offers": [],
+    "geo": [
+        "166890",
+        "167036",
+        "167122",
+        "169389",
+        "169713",
+        "Adgaming",
+        "AstralAff",
+        "Chef Team",
+        "Curka Limited",
+        "desercom",
+        "Dollar",
+        "Emorvalentin",
+        "Fellow's",
+        "GipsyLand",
+        "icqadvert",
+        "INCITE",
+        "Lopan",
+        "Marlon",
+        "mobdevprom",
+        "posekunchiki",
+        "Prague Marketing",
+        "rahvalskiy",
+        "senatuspopulus",
+        "sportbets",
+        "Syndicate",
+        "Temnyy",
+        "toronto",
+        "Traffic Devils Kiev",
+        "Traffic Devils Sem",
+        "TrafficSquad",
+        "Traffter",
+        "traffter2",
+        "vd-40",
+        "wakeapp",
+        "WWL",
+        "YellowApp",
+        "ZMteam new",
+        "Zorka",
+        "Шевчук"
+    ]
+}
